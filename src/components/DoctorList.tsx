@@ -38,7 +38,7 @@ const DoctorList: React.FC<DoctorListProps> = ({
           <Avatar
             size="medium"
             rounded
-            source={{ uri: doctor.image }}
+            source={require('../assets/images/imagem-medico-ia.jpg')}
             containerStyle={styles.avatar}
           />
           <ListItem.Content>
